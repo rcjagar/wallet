@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@components/*": ["components/*"],
+      "@icons/*": ["icons/*"],
+      "@colors/*": ["styles/colors/*"],
+      "@modes/*": ["styles/modes/*"],
+      "@services/*": ["services/*"],
+      "@contexts/*": ["contexts/*"],
+      "@constants/*": ["constants/*"],
+    }
+  }
+}
